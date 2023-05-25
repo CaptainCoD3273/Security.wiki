@@ -41,6 +41,7 @@ bVpsTXlaa0hwcFJoUDFzaFBYQXQK
 
 firstname=Hacker&lastname=Boy&username=Boss3&password=password&email=admin%40website.com&parmission=1&submit=Register
 
+xfreerdp /u:student /v:10.50.26.201 -dynamic-resolution +glyph-cache +clipboard
 
 INSERT INTO members (first_name, last_name, username, password, email, permission) VALUES ('Hacker', 'Boy', 'hacker', 'hacker', 'hacker', 1)
 
