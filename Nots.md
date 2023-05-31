@@ -102,7 +102,7 @@ show options
 
 set CMD whoami
 
-gernerate -b "\x00" -f python
+generate -b "\x00" -f python
 
 copy: buf =  b""
       buf += b"\xdb\xca\xd9\x74\x24\xf4\xbe\x79\x03\xf7\x38\x58"
